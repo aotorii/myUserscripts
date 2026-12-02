@@ -107,6 +107,8 @@ window._autoTurn = setInterval(async () => {
 ## Magapoke scraper
 Check [haruneko](https://github.com/manga-download/haruneko)
 
+Update: Not working anymore. Use haruneko instead.
+
 ## DMM scraper
 Run this in console to start the scraper.
 
